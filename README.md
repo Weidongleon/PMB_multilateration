@@ -19,10 +19,14 @@ It is intended to support:
 ---
 
 ## Dataset Structure
+
 data/
-├── water/
-├── chicken_tissue/
-└── femoral_phantom/
+
+├── water
+
+├── chicken_tissue
+
+└── femoral_phantom
 
 
 Each folder contains:
